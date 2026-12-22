@@ -1,6 +1,6 @@
 # cutjs
 
-**jQuery（v4.1.0）を内蔵**し、よく使う JavaScript の処理を短いコードで書けるようにした軽量ライブラリです。
+**[**jQuery（v4.1.0）**](https://jquery.com/)を内蔵**し、よく使う JavaScript の処理を短いコードで書けるようにした軽量ライブラリです。
 
 ## できること
 
@@ -100,5 +100,5 @@ CDNを利用する場合
 
 ## ライセンス
 
-* **cutjs**: MIT License (© 2026 static-166@github)
-* **内蔵ライブラリ**: jQuery v4.1.0 (MIT License)
+* **cut-js**: [MIT License](LICENSE) (© 2026 static-166@github)
+* **内蔵ライブラリ**: [jQuery v4.1.0](https://jquery.com/) ([MIT License](LICENSE)
