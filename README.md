@@ -83,6 +83,7 @@ $('#btn').on('click', () => {
 | `jump('URL')` | 指定したURLに移動する |
 | `jump('URL', true)` | 指定したURLを新しいタブで開く |
 | `rload()` | ページを再読み込みする |
+
 [チートシートのpdf](https://cdn.jsdelivr.net/gh/static-166/cut-js@main/cut-js_command_cheatsheet.pdf)
 
 ## 導入
