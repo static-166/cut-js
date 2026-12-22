@@ -101,4 +101,4 @@ CDNを利用する場合
 ## ライセンス
 
 * **cut-js**: [MIT License](LICENSE) (© 2026 static-166@github)
-* **内蔵ライブラリ**: [jQuery v4.1.0](https://jquery.com/) ([MIT License](LICENSE)
+* **内蔵ライブラリ**: [jQuery v4.1.0](https://jquery.com/) [MIT License](LICENSE)
