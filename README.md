@@ -7,24 +7,14 @@
 * **jQuery がそのまま使える**: 別途 jQuery を読み込む手間がありません。
 * **面倒な処理を一発で書ける**: アラート、データ保存（localStorage）、URLパラメータ取得、ページ移動などが数文字で書けます。
 
-## 使い方
-
-HTML に読み込むだけで準備完了です。
-
-```html
-<script src="cut.js"></script>
-```
-
-機能は `MyUtils` から呼び出します。
-
 ### 1. アラート・確認ダイアログ
 
 ```javascript
 // アラートを出す
-MyUtils.alt('保存しました！');
+alt('保存しました！');
 
 // 「OK」「キャンセル」の確認ダイアログ
-MyUtils.conf(
+conf(
   '本当に削除しますか？',
   () => { console.log('OKが押されたときの処理'); },
   () => { console.log('キャンセルが押されたときの処理'); }
@@ -35,13 +25,13 @@ MyUtils.conf(
 
 ```javascript
 // 文字を保存・取得・削除する
-MyUtils.strg.set('name', 'Taro');
-const name = MyUtils.strg.get('name'); // 'Taro'
-MyUtils.strg.remove('name');
+strg.set('name', 'Taro');
+const name = strg.get('name'); // 'Taro'
+strg.remove('name');
 
 // オブジェクト（配列や連想配列）をそのまま保存・取得する
-MyUtils.strg.setObj('user', { id: 1, age: 20 });
-const user = MyUtils.strg.getObj('user'); // { id: 1, age: 20 }
+strg.setObj('user', { id: 1, age: 20 });
+const user = strg.getObj('user'); // { id: 1, age: 20 }
 
 // 保存データをすべて消す
 MyUtils.strg.clear();
@@ -50,8 +40,8 @@ MyUtils.strg.clear();
 ### 3. URLパラメータの取得
 
 ```javascript
-// URLが https://example.com の場合
-const id = MyUtils.param('id'); // '123'（なければ null）
+// URLが https://example.com/?id=123 の場合
+const id = param('id'); // '123'（なければ null）
 ```
 
 ### 4. ページ移動・再読み込み
@@ -61,10 +51,10 @@ const id = MyUtils.param('id'); // '123'（なければ null）
 MyUtils.jump('https://example.com');
 
 // 新しいタブで開く
-MyUtils.jump('https://example.com', true);
+jump('https://example.com', true);
 
 // 今のページを再読み込み（リロード）する
-MyUtils.rload();
+rload();
 ```
 
 ### 5. jQuery の利用
@@ -72,7 +62,7 @@ MyUtils.rload();
 jQuery v4.1.0 が入っているので、`$` もそのまま使えます。
 
 ```javascript
-\$('#btn').on('click', () => {
+$('#btn').on('click', () => {
   MyUtils.alt('クリックされました');
 });
 ```
@@ -94,7 +84,21 @@ jQuery v4.1.0 が入っているので、`$` もそのまま使えます。
 | `jump('URL', true)` | 指定したURLを新しいタブで開く |
 | `rload()` | ページを再読み込みする |
 
+## 導入
+npmの場合
+```bash 
+npm i cut-project
+```
+pnpmの場合
+```bash 
+pnpm add cut-project
+```
+CDNを利用する場合
+```html 
+<script src="https://cdn.jsdelivr.net/npm/cut-project@1/dist/cut.min.js" integrity= "sha512-9Tk9QxHfxpOjSCwXLpZOmZRdcIcs83nDkZ4gEOy10J12w/mzYIZzSrymagOyMa2mttIKKCMe+FlnsTN4UePxpg==" crossorigin= "anonymous" refretter-policy="strict-origin-when-cross-origin">
+```
+
 ## ライセンス
 
-* **cutjs**: MIT License (Copyright © 2026 static-166@github)
+* **cutjs**: MIT License (© 2026 static-166@github)
 * **内蔵ライブラリ**: jQuery v4.1.0 (MIT License)
